@@ -1,0 +1,1 @@
+[![Angular Senior Certificate](https://img.shields.io/badge/Angular_Certified-Senior-DD0031?style=for-the-badge&logo=angular&logoColor=white&labelColor=7B1A1A)](https://certificates.dev/angular/certificates/a0d1773c-e4a2-4258-b3ea-bc9ee61f12e0)
